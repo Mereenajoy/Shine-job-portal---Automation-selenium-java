@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="10" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-18T15:02:49 IST" name="Suite" finished-at="2025-09-18T15:04:02 IST" duration-ms="73253">
+    <groups>
+    </groups>
+    <test started-at="2025-09-18T15:02:49 IST" name="Test" finished-at="2025-09-18T15:04:02 IST" duration-ms="73253">
+      <class name="basepkg.BaseClass">
+        <test-method is-config="true" signature="setup()[pri:0, instance:basepkg.BaseClass@3fc2959f]" started-at="2025-09-18T15:02:49 IST" name="setup" finished-at="2025-09-18T15:02:54 IST" duration-ms="5179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:basepkg.BaseClass@3fc2959f]" started-at="2025-09-18T15:04:01 IST" name="tearDown" finished-at="2025-09-18T15:04:02 IST" duration-ms="1228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- basepkg.BaseClass -->
+      <class name="testpkg.LoginTest">
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.LoginTest@1fa121e2]" started-at="2025-09-18T15:02:54 IST" name="method" finished-at="2025-09-18T15:02:54 IST" duration-ms="71" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="login()[pri:1, instance:testpkg.LoginTest@1fa121e2]" started-at="2025-09-18T15:02:54 IST" name="login" finished-at="2025-09-18T15:03:10 IST" duration-ms="15863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.LoginTest@1fa121e2]" started-at="2025-09-18T15:03:10 IST" name="browserclose" finished-at="2025-09-18T15:03:10 IST" duration-ms="33" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=login status=SUCCESS method=LoginTest.login()[pri:1, instance:testpkg.LoginTest@1fa121e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.LoginTest@1fa121e2]" started-at="2025-09-18T15:03:10 IST" name="method" finished-at="2025-09-18T15:03:10 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="LoginVal()[pri:2, instance:testpkg.LoginTest@1fa121e2]" started-at="2025-09-18T15:03:10 IST" name="LoginVal" finished-at="2025-09-18T15:03:11 IST" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginVal -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.LoginTest@1fa121e2]" started-at="2025-09-18T15:03:11 IST" name="browserclose" finished-at="2025-09-18T15:03:11 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=LoginVal status=SUCCESS method=LoginTest.LoginVal()[pri:2, instance:testpkg.LoginTest@1fa121e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- testpkg.LoginTest -->
+      <class name="testpkg.ProfilePageTest">
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.ProfilePageTest@62ddbd7e]" started-at="2025-09-18T15:03:36 IST" name="method" finished-at="2025-09-18T15:03:36 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="profileSummaryTest()[pri:8, instance:testpkg.ProfilePageTest@62ddbd7e]" started-at="2025-09-18T15:03:36 IST" name="profileSummaryTest" finished-at="2025-09-18T15:03:38 IST" duration-ms="1217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- profileSummaryTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.ProfilePageTest@62ddbd7e]" started-at="2025-09-18T15:03:38 IST" name="browserclose" finished-at="2025-09-18T15:03:38 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=profileSummaryTest status=SUCCESS method=ProfilePageTest.profileSummaryTest()[pri:8, instance:testpkg.ProfilePageTest@62ddbd7e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.ProfilePageTest@62ddbd7e]" started-at="2025-09-18T15:03:38 IST" name="method" finished-at="2025-09-18T15:03:38 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="fileUpload()[pri:9, instance:testpkg.ProfilePageTest@62ddbd7e]" started-at="2025-09-18T15:03:38 IST" name="fileUpload" finished-at="2025-09-18T15:03:50 IST" duration-ms="12768" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fileUpload -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.ProfilePageTest@62ddbd7e]" started-at="2025-09-18T15:03:50 IST" name="browserclose" finished-at="2025-09-18T15:03:50 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=fileUpload status=SUCCESS method=ProfilePageTest.fileUpload()[pri:9, instance:testpkg.ProfilePageTest@62ddbd7e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- testpkg.ProfilePageTest -->
+      <class name="testpkg.DashboardTest">
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:11 IST" name="method" finished-at="2025-09-18T15:03:11 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="logoVerificationTest()[pri:3, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:11 IST" name="logoVerificationTest" finished-at="2025-09-18T15:03:11 IST" duration-ms="124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoVerificationTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:11 IST" name="browserclose" finished-at="2025-09-18T15:03:11 IST" duration-ms="18" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logoVerificationTest status=SUCCESS method=DashboardTest.logoVerificationTest()[pri:3, instance:testpkg.DashboardTest@7eac9008] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:11 IST" name="method" finished-at="2025-09-18T15:03:11 IST" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="profileTest()[pri:4, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:11 IST" name="profileTest" finished-at="2025-09-18T15:03:13 IST" duration-ms="1985" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- profileTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:13 IST" name="browserclose" finished-at="2025-09-18T15:03:13 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=profileTest status=SUCCESS method=DashboardTest.profileTest()[pri:4, instance:testpkg.DashboardTest@7eac9008] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:13 IST" name="method" finished-at="2025-09-18T15:03:13 IST" duration-ms="66" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="titleverification()[pri:5, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:13 IST" name="titleverification" finished-at="2025-09-18T15:03:13 IST" duration-ms="56" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleverification -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:13 IST" name="browserclose" finished-at="2025-09-18T15:03:13 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=titleverification status=SUCCESS method=DashboardTest.titleverification()[pri:5, instance:testpkg.DashboardTest@7eac9008] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:13 IST" name="method" finished-at="2025-09-18T15:03:13 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="linkscount()[pri:6, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:13 IST" name="linkscount" finished-at="2025-09-18T15:03:13 IST" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- linkscount -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:13 IST" name="browserclose" finished-at="2025-09-18T15:03:13 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=linkscount status=SUCCESS method=DashboardTest.linkscount()[pri:6, instance:testpkg.DashboardTest@7eac9008] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:13 IST" name="method" finished-at="2025-09-18T15:03:13 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="linkverification()[pri:7, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:13 IST" name="linkverification" finished-at="2025-09-18T15:03:36 IST" duration-ms="23444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- linkverification -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.DashboardTest@7eac9008]" started-at="2025-09-18T15:03:36 IST" name="browserclose" finished-at="2025-09-18T15:03:36 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=linkverification status=SUCCESS method=DashboardTest.linkverification()[pri:7, instance:testpkg.DashboardTest@7eac9008] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- testpkg.DashboardTest -->
+      <class name="testpkg.JobForYouTest">
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.JobForYouTest@74e52ef6]" started-at="2025-09-18T15:03:50 IST" name="method" finished-at="2025-09-18T15:03:50 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="testOpenJobsForYou()[pri:1, instance:testpkg.JobForYouTest@74e52ef6]" started-at="2025-09-18T15:03:50 IST" name="testOpenJobsForYou" finished-at="2025-09-18T15:04:01 IST" duration-ms="10102" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element to be clickable: By.xpath: //a[@href='/myshine/lookingforyou'] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\meree\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56362}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56362/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c828d4d0efba1d4c5fde412ea6ce2282]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //a[@href='/myshine/lookingforyou'] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\meree\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56362}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56362/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c828d4d0efba1d4c5fde412ea6ce2282
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at pagepkg.JobForYou.openJobsForYouInNewTab(JobForYou.java:45)
+at testpkg.JobForYouTest.testOpenJobsForYou(JobForYouTest.java:13)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOpenJobsForYou -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.JobForYouTest@74e52ef6]" started-at="2025-09-18T15:04:01 IST" name="browserclose" finished-at="2025-09-18T15:04:01 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testOpenJobsForYou status=FAILURE method=JobForYouTest.testOpenJobsForYou()[pri:1, instance:testpkg.JobForYouTest@74e52ef6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="method()[pri:0, instance:testpkg.JobForYouTest@74e52ef6]" started-at="2025-09-18T15:04:01 IST" name="method" finished-at="2025-09-18T15:04:01 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+        <test-method signature="signOutTest()[pri:2, instance:testpkg.JobForYouTest@74e52ef6]" started-at="2025-09-18T15:04:01 IST" name="signOutTest" finished-at="2025-09-18T15:04:01 IST" duration-ms="286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signOutTest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.JobForYouTest@74e52ef6]" started-at="2025-09-18T15:04:01 IST" name="browserclose" finished-at="2025-09-18T15:04:01 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=signOutTest status=SUCCESS method=JobForYouTest.signOutTest()[pri:2, instance:testpkg.JobForYouTest@74e52ef6] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- testpkg.JobForYouTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

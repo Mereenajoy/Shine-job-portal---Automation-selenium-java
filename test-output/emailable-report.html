@@ -1,0 +1,39 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Suite</th></tr>
+<tr><td><a href="#t0">Test</a></td><td class="num">10</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">73,253</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">testpkg.JobForYouTest</td><td><a href="#m0">testOpenJobsForYou</a></td><td rowspan="1">1758188030977</td><td rowspan="1">10102</td></tr><tr><th colspan="4">Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="5">testpkg.DashboardTest</td><td><a href="#m1">linkscount</a></td><td rowspan="1">1758187993421</td><td rowspan="1">46</td></tr><tr class="passedeven"><td><a href="#m2">linkverification</a></td><td rowspan="1">1758187993499</td><td rowspan="1">23444</td></tr><tr class="passedeven"><td><a href="#m3">logoVerificationTest</a></td><td rowspan="1">1758187991020</td><td rowspan="1">124</td></tr><tr class="passedeven"><td><a href="#m4">profileTest</a></td><td rowspan="1">1758187991237</td><td rowspan="1">1985</td></tr><tr class="passedeven"><td><a href="#m5">titleverification</a></td><td rowspan="1">1758187993354</td><td rowspan="1">56</td></tr><tr class="passedodd"><td rowspan="1">testpkg.JobForYouTest</td><td><a href="#m6">signOutTest</a></td><td rowspan="1">1758188041090</td><td rowspan="1">286</td></tr><tr class="passedeven"><td rowspan="2">testpkg.LoginTest</td><td><a href="#m7">LoginVal</a></td><td rowspan="1">1758187990787</td><td rowspan="1">217</td></tr><tr class="passedeven"><td><a href="#m8">login</a></td><td rowspan="1">1758187974706</td><td rowspan="1">15863</td></tr><tr class="passedodd"><td rowspan="2">testpkg.ProfilePageTest</td><td><a href="#m9">fileUpload</a></td><td rowspan="1">1758188018202</td><td rowspan="1">12768</td></tr><tr class="passedodd"><td><a href="#m10">profileSummaryTest</a></td><td rowspan="1">1758188016950</td><td rowspan="1">1217</td></tr></tbody>
+</table>
+<h2>Test</h2><h3 id="m0">testpkg.JobForYouTest#testOpenJobsForYou</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //a[@href=&apos;/myshine/lookingforyou&apos;] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.34.0&apos;, revision: &apos;707dcb4246*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 140.0.7339.128, chrome: {chromedriverVersion: 140.0.7339.185 (eeea00e459e..., userDataDir: C:\Users\meree\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56362}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56362/devtoo..., se:cdpVersion: 140.0.7339.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c828d4d0efba1d4c5fde412ea6ce2282
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pagepkg.JobForYou.openJobsForYouInNewTab(JobForYou.java:45)
+	at testpkg.JobForYouTest.testOpenJobsForYou(JobForYouTest.java:13)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">testpkg.DashboardTest#linkscount</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">testpkg.DashboardTest#linkverification</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">testpkg.DashboardTest#logoVerificationTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">testpkg.DashboardTest#profileTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">testpkg.DashboardTest#titleverification</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">testpkg.JobForYouTest#signOutTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">testpkg.LoginTest#LoginVal</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">testpkg.LoginTest#login</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">testpkg.ProfilePageTest#fileUpload</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">testpkg.ProfilePageTest#profileSummaryTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>
